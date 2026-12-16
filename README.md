@@ -11,4 +11,4 @@ A structured portfolio of hands-on enterprise networking labs built and verified
 
 | Lab ID | Lab Title | Key Topics | Status |
 | :--- | :--- | :--- | :--- |
-| `Lab-01` | [LAN Connectivity and ARP Analysis](./Lab-01-LAN-Connectivity-and-ARP-Analysis) | Switch MAC Table, ARP, ICMP, Local vs. Remote Subnets |Completed|
+| `Lab-01` | [LAN Connectivity and ARP Analysis](./Lab-01-LAN-Connectivity-and-ARP-Analysis) | Switch MAC Table, ARP, ICMP, Local vs. Remote Subnets | Completed |
